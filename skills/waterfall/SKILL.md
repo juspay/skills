@@ -25,5 +25,5 @@ Then you open a new Kolu split terminal, and run the implementor agent (in the s
 - You are banned from starting new agents or new PRs without human's approval.
 - You are banned from terminating the implementor agent terminal *unless* the PR gets merged or closed.
 
-[^debrief]: Use kolu debrief to wait on any kolu terminal running an agent to go idle.
+[^debrief]: Use kolu debrief to wait on any kolu terminal running an agent to go idle. Additionally, in the brief ban any use of question tool by the implementor.
 [^pr]: PR ttle & body should be interesting to read to users, not boring.
